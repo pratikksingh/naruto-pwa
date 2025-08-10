@@ -9,7 +9,6 @@ const ASSETS_TO_CACHE = [
   OFFLINE_PAGE,
   "/manifest.json",
   "/favicon.ico",
-  "/mask_icon.png",
 ];
 
 // Install event: cache required assets
