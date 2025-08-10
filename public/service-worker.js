@@ -2,12 +2,14 @@ const CACHE_NAME = "pwa-cache-v1";
 const OFFLINE_PAGE = "/offline.html";
 
 // List of URLs to cache during install
+
 const ASSETS_TO_CACHE = [
   "/",
   "/index.html",
   OFFLINE_PAGE,
-  "/styles.css", // example
-  "/app.js", // example
+  "/manifest.json",
+  "/favicon.ico",
+  "/mask_icon.png",
 ];
 
 // Install event: cache required assets

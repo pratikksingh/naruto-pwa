@@ -44,7 +44,7 @@ function App() {
               <p>{name}</p>
 
               <img
-                alt="character_name"
+                alt={name}
                 src={images[0]}
                 style={{
                   objectFit: "contain",
