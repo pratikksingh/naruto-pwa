@@ -1,0 +1,26 @@
+
+.characters-section{
+    padding: 2%;
+}
+
+.search-input{
+    width: 20%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    background-color: #fff;
+    display: block;
+    margin: auto;
+}
+
+.fav-button{
+    font-size: 20px;
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    background: transparent;
+}
